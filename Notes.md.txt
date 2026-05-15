@@ -1,0 +1,11 @@
+#Regression model notes
+
+# From the regression analysis, 'total_bill is the most influential.
+# The regression coefficient was positive.
+
+#Interpretation
+
+#Customers with higher bills leave larger tips.
+
+
+

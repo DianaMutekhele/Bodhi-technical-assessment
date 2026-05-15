@@ -1,0 +1,13 @@
+BODHI TECHNICAL ASSESSMENT
+
+Task.
+Task
+Create a GitHub / Gitlab repository for your solution.
+Download and use this dataset: https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv
+Using the dataset:
+Load and inspect the data
+Build a simple regression model to predict tip
+Report model performance (for example RMSE or R²)
+In a Notes.md file explain which variable appears most influential
+Write code to generate one clear visualisation (bar chart preferred) that explains your findings.
+Push your work to GitHub and share the repository link.
